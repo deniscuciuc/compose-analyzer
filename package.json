@@ -60,7 +60,7 @@
     "release:major": "npm version major && git push && git push --tags"
   },
   "dependencies": {
-    "@inquirer/prompts": "^8.7.2",
+    "@inquirer/prompts": "^10.0.2",
     "js-yaml": "^5.4.1"
   },
   "optionalDependencies": {
